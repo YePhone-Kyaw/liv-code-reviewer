@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/CodeReviewer.Api/CodeReviewer.Api.csproj" Id="f5943b60-b1a9-4f34-9290-f045a4689a05" />
+  <Project Path="tests/CodeReviewer.Tests/CodeReviewer.Tests.csproj" Id="bb1917d3-2a35-47df-bc02-d3daa690b239" />
+</Solution>
