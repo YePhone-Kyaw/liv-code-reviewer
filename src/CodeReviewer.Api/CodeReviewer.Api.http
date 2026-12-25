@@ -1,6 +1,10 @@
-@CodeReviewer.Api_HostAddress = http://localhost:7021
+@CodeReviewer.Api_HostAddress = https://localhost:7021
 
-GET {{CodeReviewer.Api_HostAddress}}/weatherforecast/
+POST {{CodeReviewer.Api_HostAddress}}/webhooks/github
 Accept: application/json
+X-GitHub-Event: ping
+Content-Type: application/json
+
+{ "zen": "hello" }
 
 ###
